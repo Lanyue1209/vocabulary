@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vocabulary": {
+      "command": "C:\\Users\\你的用户名\\vocab-mcp\\vocab-mcp.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}

@@ -11,11 +11,16 @@ import json
 import logging
 import os
 import pathlib
+import sys
 
 import httpx
 from mcp.server.mcpserver import MCPServer
 
-CONFIG_PATH = pathlib.Path(__file__).resolve().parent.parent / "config.json"
+if getattr(sys, "frozen", False):
+    # 打包成单文件 exe 后 __file__ 指向临时解包目录，配置要读 exe 同目录的 config.json
+    CONFIG_PATH = pathlib.Path(sys.executable).resolve().parent / "config.json"
+else:
+    CONFIG_PATH = pathlib.Path(__file__).resolve().parent.parent / "config.json"
 
 DEFAULT_BASE_URL = "http://127.0.0.1:8721"
 REQUEST_TIMEOUT = 10.0

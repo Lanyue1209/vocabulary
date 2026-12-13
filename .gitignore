@@ -25,5 +25,10 @@ mcp/.venv/
 __pycache__/
 *.pyc
 
+# PyInstaller 打包产物
+mcp/dist/
+mcp/share/*.exe
+mcp/share/*.zip
+
 # 本地令牌配置，仓库里只保留 config.example.json
 mcp/config.json
