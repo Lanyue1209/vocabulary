@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "vocabulary": {
+      "command": "C:\\Users\\wuwuw\\Documents\\vocabulary\\mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\wuwuw\\Documents\\vocabulary\\mcp\\vocab_mcp\\server.py"
+      ],
+      "env": {
+        "VOCAB_BASE_URL": "http://手机IP:8721",
+        "VOCAB_TOKEN": "在手机 App 的「Agent 接入」页点复制"
+      }
+    }
+  }
+}
